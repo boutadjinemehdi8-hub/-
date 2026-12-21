@@ -1,0 +1,10 @@
+BAKHOUCH STORE — VERSION DE DEMONSTRATION
+
+1) Ouvrir index.html dans un navigateur pour tester la boutique.
+2) Remplacer le numéro WhatsApp dans index.html :
+   const WHATSAPP_NUMBER = "213XXXXXXXXX";
+   Utiliser le format international sans +, par exemple 213XXXXXXXXX.
+3) Les produits et prix affichés sont des exemples. Ajouter les vrais produits, photos, tailles et prix.
+4) La gestion rapide des produits en bas de la page enregistre les ajouts dans le navigateur utilisé.
+   Pour administrer le catalogue depuis plusieurs téléphones et ordinateurs, il faudra une base de données / un back-office connecté.
+5) La page est prête à être publiée sur un hébergement statique (GitHub Pages ou Cloudflare Pages).
